@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Oleg\\Documents\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\mainlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\mainlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\mainlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\mainlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\models\\testcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\testcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\db\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\db\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\converters\\convert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\converters\\convert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\models\\productnamelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\productnamelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\addoreditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\addoreditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\addoreditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\addoreditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Oleg\\.nuget\\packages\\materialdesigncolors\\5.3.2\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|c:\\users\\oleg\\documents\\wpfapp1\\wpfapp1\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC28AB7D-165C-460E-BE26-8AB00433A81A}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\Image.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\Image.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:55:45.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Convert.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Converters\\Convert.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Converters\\Convert.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Converters\\Convert.cs",
+              "RelativeToolTip": "WpfApp1\\Converters\\Convert.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:49:39.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainListPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\MainListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainListPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Views\\MainListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:28:23.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBService.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\DB\\DBService.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\DB\\DBService.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\DB\\DBService.cs",
+              "RelativeToolTip": "WpfApp1\\DB\\DBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T00:29:47.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\Product.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T00:38:25.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-06T12:22:15.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestContext.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\TestContext.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\TestContext.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\TestContext.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\TestContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wCEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T00:29:05.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainListPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\MainListPage.xaml",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainListPage.xaml",
+              "RelativeToolTip": "WpfApp1\\Views\\MainListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-06T12:32:07.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\App.xaml",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\App.xaml",
+              "RelativeToolTip": "WpfApp1\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-06T12:27:56.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductNameList.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\ProductNameList.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\ProductNameList.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Models\\ProductNameList.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\ProductNameList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T03:06:54.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "WpfApp1\\Views\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-06T12:30:55.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:31:53.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddOrEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\AddOrEditPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\AddOrEditPage.xaml",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\AddOrEditPage.xaml",
+              "RelativeToolTip": "WpfApp1\\Views\\AddOrEditPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T00:43:17.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddOrEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\AddOrEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\AddOrEditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\AddOrEditPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Views\\AddOrEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:34:43.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Oleg\\.nuget\\packages\\materialdesigncolors\\5.3.2\\README.md",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\materialdesigncolors\\5.3.2\\README.md",
+              "ToolTip": "C:\\Users\\Oleg\\.nuget\\packages\\materialdesigncolors\\5.3.2\\README.md [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\materialdesigncolors\\5.3.2\\README.md [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-06T17:30:18.643Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Oleg\\Documents\\WpfApp1\\WpfApp1\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:22:11.954Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
